@@ -1,0 +1,813 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00E356F31AD99517003FC87E /* ManifestQuranTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 00E356F21AD99517003FC87E /* ManifestQuranTests.m */; };
+		0C80B921A6F3F58F76C31292 /* libPods-ManifestQuran.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-ManifestQuran.a */; };
+		13B07FBC1A68108700A75B9A /* AppDelegate.mm in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.mm */; };
+		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		13B07FC11A68108700A75B9A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		7699B88040F8A987B510C191 /* libPods-ManifestQuran-ManifestQuranTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 19F6CBCC0A4E27FBF8BF4A61 /* libPods-ManifestQuran-ManifestQuranTests.a */; };
+		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		88F02B58E66C4FCB8CFF8327 /* Hanuman-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 00C1C89CDE9C499F9893B867 /* Hanuman-Black.ttf */; };
+		7377697AD60E4B62A998459C /* Hanuman-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3B9E152886BD49A4AD2E9DA6 /* Hanuman-Bold.ttf */; };
+		78009C1033AE4838BFEFB4F2 /* Hanuman-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 10C027D50AA94694AE638C2B /* Hanuman-Light.ttf */; };
+		2D98DDEA41BA40D5AF5C2CA0 /* Hanuman-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 56D84D54EC4C4685AB9923D7 /* Hanuman-Regular.ttf */; };
+		FC13CF40A8774303AD82355F /* ahronbd.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BD323DCD8B994A26A36D7BDA /* ahronbd.ttf */; };
+		2C3C7D596BCF43EFBC13F2FD /* AlAfefah.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0DAA252A31AF40EB8C729127 /* AlAfefah.ttf */; };
+		5CB6E99DECE24B9DBB09B756 /* AlEkbariahfont.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 93BA768663774B1E8EF5AE01 /* AlEkbariahfont.ttf */; };
+		3D1682A33E674D95939EAAA2 /* andlso.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D498E2C1C2444D10AB1AA04B /* andlso.ttf */; };
+		D806A090D0714D14B952FD36 /* angsa.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3BDD29A31C6F400A9F00F1E9 /* angsa.ttf */; };
+		E536106CA8594385BC8378E4 /* angsab.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C4E79E5DA939469C9A427D00 /* angsab.ttf */; };
+		AC36428122204E1D9C897F52 /* angsai.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5A520394B8914B1E8C3ACB1E /* angsai.ttf */; };
+		77480274078448C18975A220 /* angsau.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 56FD5E119E574B10A1D15770 /* angsau.ttf */; };
+		DBDC15B74CD14D23B4640F50 /* angsaub.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7F3B3C75455648888B4D0329 /* angsaub.ttf */; };
+		2460C2629AB64D798782AB1A /* angsaui.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F69A50347A2740F3B522C991 /* angsaui.ttf */; };
+		2A785E91D3EA4D21959E076D /* angsauz.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5EE6A1D20318410093551FEC /* angsauz.ttf */; };
+		A4F65B7B30D14F4C8C041436 /* angsaz.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 33B1401B34AC4B1AB78FB4B5 /* angsaz.ttf */; };
+		6AC5E733737E43F786485C18 /* aparaj.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C108BE3E99314269841D54ED /* aparaj.ttf */; };
+		34297687914F4C8C88336F70 /* aparajb.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9EBE068F7D374240AADA59A6 /* aparajb.ttf */; };
+		7BCCA66C74264F67B85D3D95 /* aparajbi.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3C5697A9172B41EEB680D8FD /* aparajbi.ttf */; };
+		3192A31B80E64075B514B845 /* aparaji.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 303728CBD2C44979AB7B1832 /* aparaji.ttf */; };
+		11D317E9F2044A50B59F5DC0 /* arabic7modernssk_0.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 63139A67BEA14968AE40EF32 /* arabic7modernssk_0.ttf */; };
+		AC2B1D9D16A34A538FE93CED /* arabic_transparent_0.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9053E9FA873E42E98054ACA3 /* arabic_transparent_0.ttf */; };
+		5C915C1CE45446398DBF418F /* arabic_transparent_bold_0.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EE15B52F50E244CAB928C1BD /* arabic_transparent_bold_0.ttf */; };
+		CCFDFF1C8E6047D99C047251 /* AKHBR.TTF in Resources */ = {isa = PBXBuildFile; fileRef = F25B9526F7E94E0DA3DEAB57 /* AKHBR.TTF */; };
+		C66F926A62154E05A78601A9 /* AKHBRBD.TTF in Resources */ = {isa = PBXBuildFile; fileRef = 1E8544F5433C41AC923607EF /* AKHBRBD.TTF */; };
+		1AE20516E94340CD97FD408B /* ALGER.TTF in Resources */ = {isa = PBXBuildFile; fileRef = 06AE1BCDE2654464ADDB7B03 /* ALGER.TTF */; };
+		1333BAC02E5B4C25914BFA62 /* ANTQUAB.TTF in Resources */ = {isa = PBXBuildFile; fileRef = 1D1AF2BEC66A4FF2B375F7C7 /* ANTQUAB.TTF */; };
+		9481B1AD881842BE89390309 /* ANTQUABI.TTF in Resources */ = {isa = PBXBuildFile; fileRef = D216711873DC4965BDECA74C /* ANTQUABI.TTF */; };
+		F935B201F0CD474E8C6E0866 /* ANTQUAI.TTF in Resources */ = {isa = PBXBuildFile; fileRef = 0CB923963F334B1CB4A1A884 /* ANTQUAI.TTF */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		00E356F41AD99517003FC87E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 13B07F861A680F5B00A75B9A;
+			remoteInfo = ManifestQuran;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00E356EE1AD99517003FC87E /* ManifestQuranTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ManifestQuranTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		00E356F11AD99517003FC87E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		00E356F21AD99517003FC87E /* ManifestQuranTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ManifestQuranTests.m; sourceTree = "<group>"; };
+		13B07F961A680F5B00A75B9A /* ManifestQuran.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ManifestQuran.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		13B07FAF1A68108700A75B9A /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = ManifestQuran/AppDelegate.h; sourceTree = "<group>"; };
+		13B07FB01A68108700A75B9A /* AppDelegate.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; name = AppDelegate.mm; path = ManifestQuran/AppDelegate.mm; sourceTree = "<group>"; };
+		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = ManifestQuran/Images.xcassets; sourceTree = "<group>"; };
+		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = ManifestQuran/Info.plist; sourceTree = "<group>"; };
+		13B07FB71A68108700A75B9A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = ManifestQuran/main.m; sourceTree = "<group>"; };
+		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = ManifestQuran/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		19F6CBCC0A4E27FBF8BF4A61 /* libPods-ManifestQuran-ManifestQuranTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-ManifestQuran-ManifestQuranTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B4392A12AC88292D35C810B /* Pods-ManifestQuran.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ManifestQuran.debug.xcconfig"; path = "Target Support Files/Pods-ManifestQuran/Pods-ManifestQuran.debug.xcconfig"; sourceTree = "<group>"; };
+		5709B34CF0A7D63546082F79 /* Pods-ManifestQuran.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ManifestQuran.release.xcconfig"; path = "Target Support Files/Pods-ManifestQuran/Pods-ManifestQuran.release.xcconfig"; sourceTree = "<group>"; };
+		5B7EB9410499542E8C5724F5 /* Pods-ManifestQuran-ManifestQuranTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ManifestQuran-ManifestQuranTests.debug.xcconfig"; path = "Target Support Files/Pods-ManifestQuran-ManifestQuranTests/Pods-ManifestQuran-ManifestQuranTests.debug.xcconfig"; sourceTree = "<group>"; };
+		5DCACB8F33CDC322A6C60F78 /* libPods-ManifestQuran.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-ManifestQuran.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = ManifestQuran/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		89C6BE57DB24E9ADA2F236DE /* Pods-ManifestQuran-ManifestQuranTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ManifestQuran-ManifestQuranTests.release.xcconfig"; path = "Target Support Files/Pods-ManifestQuran-ManifestQuranTests/Pods-ManifestQuran-ManifestQuranTests.release.xcconfig"; sourceTree = "<group>"; };
+		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		00C1C89CDE9C499F9893B867 /* Hanuman-Black.ttf */ = {isa = PBXFileReference; name = "Hanuman-Black.ttf"; path = "../screens/assets/fonts/Hanuman-Black.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3B9E152886BD49A4AD2E9DA6 /* Hanuman-Bold.ttf */ = {isa = PBXFileReference; name = "Hanuman-Bold.ttf"; path = "../screens/assets/fonts/Hanuman-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		10C027D50AA94694AE638C2B /* Hanuman-Light.ttf */ = {isa = PBXFileReference; name = "Hanuman-Light.ttf"; path = "../screens/assets/fonts/Hanuman-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		56D84D54EC4C4685AB9923D7 /* Hanuman-Regular.ttf */ = {isa = PBXFileReference; name = "Hanuman-Regular.ttf"; path = "../screens/assets/fonts/Hanuman-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		BD323DCD8B994A26A36D7BDA /* ahronbd.ttf */ = {isa = PBXFileReference; name = "ahronbd.ttf"; path = "../screens/assets/fonts/ahronbd.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		0DAA252A31AF40EB8C729127 /* AlAfefah.ttf */ = {isa = PBXFileReference; name = "AlAfefah.ttf"; path = "../screens/assets/fonts/AlAfefah.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		93BA768663774B1E8EF5AE01 /* AlEkbariahfont.ttf */ = {isa = PBXFileReference; name = "AlEkbariahfont.ttf"; path = "../screens/assets/fonts/AlEkbariahfont.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D498E2C1C2444D10AB1AA04B /* andlso.ttf */ = {isa = PBXFileReference; name = "andlso.ttf"; path = "../screens/assets/fonts/andlso.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3BDD29A31C6F400A9F00F1E9 /* angsa.ttf */ = {isa = PBXFileReference; name = "angsa.ttf"; path = "../screens/assets/fonts/angsa.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C4E79E5DA939469C9A427D00 /* angsab.ttf */ = {isa = PBXFileReference; name = "angsab.ttf"; path = "../screens/assets/fonts/angsab.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5A520394B8914B1E8C3ACB1E /* angsai.ttf */ = {isa = PBXFileReference; name = "angsai.ttf"; path = "../screens/assets/fonts/angsai.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		56FD5E119E574B10A1D15770 /* angsau.ttf */ = {isa = PBXFileReference; name = "angsau.ttf"; path = "../screens/assets/fonts/angsau.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7F3B3C75455648888B4D0329 /* angsaub.ttf */ = {isa = PBXFileReference; name = "angsaub.ttf"; path = "../screens/assets/fonts/angsaub.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		F69A50347A2740F3B522C991 /* angsaui.ttf */ = {isa = PBXFileReference; name = "angsaui.ttf"; path = "../screens/assets/fonts/angsaui.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5EE6A1D20318410093551FEC /* angsauz.ttf */ = {isa = PBXFileReference; name = "angsauz.ttf"; path = "../screens/assets/fonts/angsauz.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		33B1401B34AC4B1AB78FB4B5 /* angsaz.ttf */ = {isa = PBXFileReference; name = "angsaz.ttf"; path = "../screens/assets/fonts/angsaz.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C108BE3E99314269841D54ED /* aparaj.ttf */ = {isa = PBXFileReference; name = "aparaj.ttf"; path = "../screens/assets/fonts/aparaj.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9EBE068F7D374240AADA59A6 /* aparajb.ttf */ = {isa = PBXFileReference; name = "aparajb.ttf"; path = "../screens/assets/fonts/aparajb.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3C5697A9172B41EEB680D8FD /* aparajbi.ttf */ = {isa = PBXFileReference; name = "aparajbi.ttf"; path = "../screens/assets/fonts/aparajbi.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		303728CBD2C44979AB7B1832 /* aparaji.ttf */ = {isa = PBXFileReference; name = "aparaji.ttf"; path = "../screens/assets/fonts/aparaji.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		63139A67BEA14968AE40EF32 /* arabic7modernssk_0.ttf */ = {isa = PBXFileReference; name = "arabic7modernssk_0.ttf"; path = "../screens/assets/fonts/arabic7modernssk_0.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9053E9FA873E42E98054ACA3 /* arabic_transparent_0.ttf */ = {isa = PBXFileReference; name = "arabic_transparent_0.ttf"; path = "../screens/assets/fonts/arabic_transparent_0.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		EE15B52F50E244CAB928C1BD /* arabic_transparent_bold_0.ttf */ = {isa = PBXFileReference; name = "arabic_transparent_bold_0.ttf"; path = "../screens/assets/fonts/arabic_transparent_bold_0.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		F25B9526F7E94E0DA3DEAB57 /* AKHBR.TTF */ = {isa = PBXFileReference; name = "AKHBR.TTF"; path = "../screens/assets/fonts/AKHBR.TTF"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		1E8544F5433C41AC923607EF /* AKHBRBD.TTF */ = {isa = PBXFileReference; name = "AKHBRBD.TTF"; path = "../screens/assets/fonts/AKHBRBD.TTF"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		06AE1BCDE2654464ADDB7B03 /* ALGER.TTF */ = {isa = PBXFileReference; name = "ALGER.TTF"; path = "../screens/assets/fonts/ALGER.TTF"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		1D1AF2BEC66A4FF2B375F7C7 /* ANTQUAB.TTF */ = {isa = PBXFileReference; name = "ANTQUAB.TTF"; path = "../screens/assets/fonts/ANTQUAB.TTF"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D216711873DC4965BDECA74C /* ANTQUABI.TTF */ = {isa = PBXFileReference; name = "ANTQUABI.TTF"; path = "../screens/assets/fonts/ANTQUABI.TTF"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		0CB923963F334B1CB4A1A884 /* ANTQUAI.TTF */ = {isa = PBXFileReference; name = "ANTQUAI.TTF"; path = "../screens/assets/fonts/ANTQUAI.TTF"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		00E356EB1AD99517003FC87E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7699B88040F8A987B510C191 /* libPods-ManifestQuran-ManifestQuranTests.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F8C1A680F5B00A75B9A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C80B921A6F3F58F76C31292 /* libPods-ManifestQuran.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00E356EF1AD99517003FC87E /* ManifestQuranTests */ = {
+			isa = PBXGroup;
+			children = (
+				00E356F21AD99517003FC87E /* ManifestQuranTests.m */,
+				00E356F01AD99517003FC87E /* Supporting Files */,
+			);
+			path = ManifestQuranTests;
+			sourceTree = "<group>";
+		};
+		00E356F01AD99517003FC87E /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				00E356F11AD99517003FC87E /* Info.plist */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		13B07FAE1A68108700A75B9A /* ManifestQuran */ = {
+			isa = PBXGroup;
+			children = (
+				13B07FAF1A68108700A75B9A /* AppDelegate.h */,
+				13B07FB01A68108700A75B9A /* AppDelegate.mm */,
+				13B07FB51A68108700A75B9A /* Images.xcassets */,
+				13B07FB61A68108700A75B9A /* Info.plist */,
+				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
+				13B07FB71A68108700A75B9A /* main.m */,
+				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
+			);
+			name = ManifestQuran;
+			sourceTree = "<group>";
+		};
+		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
+				5DCACB8F33CDC322A6C60F78 /* libPods-ManifestQuran.a */,
+				19F6CBCC0A4E27FBF8BF4A61 /* libPods-ManifestQuran-ManifestQuranTests.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Libraries;
+			sourceTree = "<group>";
+		};
+		83CBB9F61A601CBA00E9B192 = {
+			isa = PBXGroup;
+			children = (
+				13B07FAE1A68108700A75B9A /* ManifestQuran */,
+				832341AE1AAA6A7D00B99B32 /* Libraries */,
+				00E356EF1AD99517003FC87E /* ManifestQuranTests */,
+				83CBBA001A601CBA00E9B192 /* Products */,
+				2D16E6871FA4F8E400B85C8A /* Frameworks */,
+				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				39918E76F7D2412590BE0F65 /* Resources */,
+			);
+			indentWidth = 2;
+			sourceTree = "<group>";
+			tabWidth = 2;
+			usesTabs = 0;
+		};
+		83CBBA001A601CBA00E9B192 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				13B07F961A680F5B00A75B9A /* ManifestQuran.app */,
+				00E356EE1AD99517003FC87E /* ManifestQuranTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				3B4392A12AC88292D35C810B /* Pods-ManifestQuran.debug.xcconfig */,
+				5709B34CF0A7D63546082F79 /* Pods-ManifestQuran.release.xcconfig */,
+				5B7EB9410499542E8C5724F5 /* Pods-ManifestQuran-ManifestQuranTests.debug.xcconfig */,
+				89C6BE57DB24E9ADA2F236DE /* Pods-ManifestQuran-ManifestQuranTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		39918E76F7D2412590BE0F65 /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				00C1C89CDE9C499F9893B867 /* Hanuman-Black.ttf */,
+				3B9E152886BD49A4AD2E9DA6 /* Hanuman-Bold.ttf */,
+				10C027D50AA94694AE638C2B /* Hanuman-Light.ttf */,
+				56D84D54EC4C4685AB9923D7 /* Hanuman-Regular.ttf */,
+				BD323DCD8B994A26A36D7BDA /* ahronbd.ttf */,
+				0DAA252A31AF40EB8C729127 /* AlAfefah.ttf */,
+				93BA768663774B1E8EF5AE01 /* AlEkbariahfont.ttf */,
+				D498E2C1C2444D10AB1AA04B /* andlso.ttf */,
+				3BDD29A31C6F400A9F00F1E9 /* angsa.ttf */,
+				C4E79E5DA939469C9A427D00 /* angsab.ttf */,
+				5A520394B8914B1E8C3ACB1E /* angsai.ttf */,
+				56FD5E119E574B10A1D15770 /* angsau.ttf */,
+				7F3B3C75455648888B4D0329 /* angsaub.ttf */,
+				F69A50347A2740F3B522C991 /* angsaui.ttf */,
+				5EE6A1D20318410093551FEC /* angsauz.ttf */,
+				33B1401B34AC4B1AB78FB4B5 /* angsaz.ttf */,
+				C108BE3E99314269841D54ED /* aparaj.ttf */,
+				9EBE068F7D374240AADA59A6 /* aparajb.ttf */,
+				3C5697A9172B41EEB680D8FD /* aparajbi.ttf */,
+				303728CBD2C44979AB7B1832 /* aparaji.ttf */,
+				63139A67BEA14968AE40EF32 /* arabic7modernssk_0.ttf */,
+				9053E9FA873E42E98054ACA3 /* arabic_transparent_0.ttf */,
+				EE15B52F50E244CAB928C1BD /* arabic_transparent_bold_0.ttf */,
+				F25B9526F7E94E0DA3DEAB57 /* AKHBR.TTF */,
+				1E8544F5433C41AC923607EF /* AKHBRBD.TTF */,
+				06AE1BCDE2654464ADDB7B03 /* ALGER.TTF */,
+				1D1AF2BEC66A4FF2B375F7C7 /* ANTQUAB.TTF */,
+				D216711873DC4965BDECA74C /* ANTQUABI.TTF */,
+				0CB923963F334B1CB4A1A884 /* ANTQUAI.TTF */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		00E356ED1AD99517003FC87E /* ManifestQuranTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00E357021AD99517003FC87E /* Build configuration list for PBXNativeTarget "ManifestQuranTests" */;
+			buildPhases = (
+				A55EABD7B0C7F3A422A6CC61 /* [CP] Check Pods Manifest.lock */,
+				00E356EA1AD99517003FC87E /* Sources */,
+				00E356EB1AD99517003FC87E /* Frameworks */,
+				00E356EC1AD99517003FC87E /* Resources */,
+				C59DA0FBD6956966B86A3779 /* [CP] Embed Pods Frameworks */,
+				F6A41C54EA430FDDC6A6ED99 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				00E356F51AD99517003FC87E /* PBXTargetDependency */,
+			);
+			name = ManifestQuranTests;
+			productName = ManifestQuranTests;
+			productReference = 00E356EE1AD99517003FC87E /* ManifestQuranTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		13B07F861A680F5B00A75B9A /* ManifestQuran */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "ManifestQuran" */;
+			buildPhases = (
+				C38B50BA6285516D6DCD4F65 /* [CP] Check Pods Manifest.lock */,
+				13B07F871A680F5B00A75B9A /* Sources */,
+				13B07F8C1A680F5B00A75B9A /* Frameworks */,
+				13B07F8E1A680F5B00A75B9A /* Resources */,
+				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
+				00EEFC60759A1932668264C0 /* [CP] Embed Pods Frameworks */,
+				E235C05ADACE081382539298 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ManifestQuran;
+			productName = ManifestQuran;
+			productReference = 13B07F961A680F5B00A75B9A /* ManifestQuran.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		83CBB9F71A601CBA00E9B192 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1210;
+				TargetAttributes = {
+					00E356ED1AD99517003FC87E = {
+						CreatedOnToolsVersion = 6.2;
+						TestTargetID = 13B07F861A680F5B00A75B9A;
+					};
+					13B07F861A680F5B00A75B9A = {
+						LastSwiftMigration = 1120;
+					};
+				};
+			};
+			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "ManifestQuran" */;
+			compatibilityVersion = "Xcode 12.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 83CBB9F61A601CBA00E9B192;
+			productRefGroup = 83CBBA001A601CBA00E9B192 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				13B07F861A680F5B00A75B9A /* ManifestQuran */,
+				00E356ED1AD99517003FC87E /* ManifestQuranTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00E356EC1AD99517003FC87E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F8E1A680F5B00A75B9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
+				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				88F02B58E66C4FCB8CFF8327 /* Hanuman-Black.ttf in Resources */,
+				7377697AD60E4B62A998459C /* Hanuman-Bold.ttf in Resources */,
+				78009C1033AE4838BFEFB4F2 /* Hanuman-Light.ttf in Resources */,
+				2D98DDEA41BA40D5AF5C2CA0 /* Hanuman-Regular.ttf in Resources */,
+				FC13CF40A8774303AD82355F /* ahronbd.ttf in Resources */,
+				2C3C7D596BCF43EFBC13F2FD /* AlAfefah.ttf in Resources */,
+				5CB6E99DECE24B9DBB09B756 /* AlEkbariahfont.ttf in Resources */,
+				3D1682A33E674D95939EAAA2 /* andlso.ttf in Resources */,
+				D806A090D0714D14B952FD36 /* angsa.ttf in Resources */,
+				E536106CA8594385BC8378E4 /* angsab.ttf in Resources */,
+				AC36428122204E1D9C897F52 /* angsai.ttf in Resources */,
+				77480274078448C18975A220 /* angsau.ttf in Resources */,
+				DBDC15B74CD14D23B4640F50 /* angsaub.ttf in Resources */,
+				2460C2629AB64D798782AB1A /* angsaui.ttf in Resources */,
+				2A785E91D3EA4D21959E076D /* angsauz.ttf in Resources */,
+				A4F65B7B30D14F4C8C041436 /* angsaz.ttf in Resources */,
+				6AC5E733737E43F786485C18 /* aparaj.ttf in Resources */,
+				34297687914F4C8C88336F70 /* aparajb.ttf in Resources */,
+				7BCCA66C74264F67B85D3D95 /* aparajbi.ttf in Resources */,
+				3192A31B80E64075B514B845 /* aparaji.ttf in Resources */,
+				11D317E9F2044A50B59F5DC0 /* arabic7modernssk_0.ttf in Resources */,
+				AC2B1D9D16A34A538FE93CED /* arabic_transparent_0.ttf in Resources */,
+				5C915C1CE45446398DBF418F /* arabic_transparent_bold_0.ttf in Resources */,
+				CCFDFF1C8E6047D99C047251 /* AKHBR.TTF in Resources */,
+				C66F926A62154E05A78601A9 /* AKHBRBD.TTF in Resources */,
+				1AE20516E94340CD97FD408B /* ALGER.TTF in Resources */,
+				1333BAC02E5B4C25914BFA62 /* ANTQUAB.TTF in Resources */,
+				9481B1AD881842BE89390309 /* ANTQUABI.TTF in Resources */,
+				F935B201F0CD474E8C6E0866 /* ANTQUAI.TTF in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/.xcode.env.local",
+				"$(SRCROOT)/.xcode.env",
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nWITH_ENVIRONMENT=\"$REACT_NATIVE_PATH/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"$REACT_NATIVE_PATH/scripts/react-native-xcode.sh\"\n\n/bin/sh -c \"$WITH_ENVIRONMENT $REACT_NATIVE_XCODE\"\n";
+		};
+		00EEFC60759A1932668264C0 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ManifestQuran/Pods-ManifestQuran-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ManifestQuran/Pods-ManifestQuran-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ManifestQuran/Pods-ManifestQuran-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A55EABD7B0C7F3A422A6CC61 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ManifestQuran-ManifestQuranTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C38B50BA6285516D6DCD4F65 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ManifestQuran-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C59DA0FBD6956966B86A3779 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ManifestQuran-ManifestQuranTests/Pods-ManifestQuran-ManifestQuranTests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ManifestQuran-ManifestQuranTests/Pods-ManifestQuran-ManifestQuranTests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ManifestQuran-ManifestQuranTests/Pods-ManifestQuran-ManifestQuranTests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		E235C05ADACE081382539298 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ManifestQuran/Pods-ManifestQuran-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ManifestQuran/Pods-ManifestQuran-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ManifestQuran/Pods-ManifestQuran-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F6A41C54EA430FDDC6A6ED99 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ManifestQuran-ManifestQuranTests/Pods-ManifestQuran-ManifestQuranTests-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ManifestQuran-ManifestQuranTests/Pods-ManifestQuran-ManifestQuranTests-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ManifestQuran-ManifestQuranTests/Pods-ManifestQuran-ManifestQuranTests-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00E356EA1AD99517003FC87E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00E356F31AD99517003FC87E /* ManifestQuranTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F871A680F5B00A75B9A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				13B07FBC1A68108700A75B9A /* AppDelegate.mm in Sources */,
+				13B07FC11A68108700A75B9A /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		00E356F51AD99517003FC87E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 13B07F861A680F5B00A75B9A /* ManifestQuran */;
+			targetProxy = 00E356F41AD99517003FC87E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		00E356F61AD99517003FC87E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5B7EB9410499542E8C5724F5 /* Pods-ManifestQuran-ManifestQuranTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = ManifestQuranTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-ObjC",
+					"-lc++",
+					"$(inherited)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ManifestQuran.app/ManifestQuran";
+			};
+			name = Debug;
+		};
+		00E356F71AD99517003FC87E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 89C6BE57DB24E9ADA2F236DE /* Pods-ManifestQuran-ManifestQuranTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COPY_PHASE_STRIP = NO;
+				INFOPLIST_FILE = ManifestQuranTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-ObjC",
+					"-lc++",
+					"$(inherited)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ManifestQuran.app/ManifestQuran";
+			};
+			name = Release;
+		};
+		13B07F941A680F5B00A75B9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3B4392A12AC88292D35C810B /* Pods-ManifestQuran.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = ManifestQuran/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = ManifestQuran;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		13B07F951A680F5B00A75B9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5709B34CF0A7D63546082F79 /* Pods-ManifestQuran.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = ManifestQuran/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = ManifestQuran;
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		83CBBA201A601CBA00E9B192 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"\"$(SDKROOT)/usr/lib/swift\"",
+					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
+					"\"$(inherited)\"",
+				);
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"-DFOLLY_NO_CONFIG",
+					"-DFOLLY_MOBILE=1",
+					"-DFOLLY_USE_LIBCPP=1",
+					"-DFOLLY_CFG_NO_COROUTINES=1",
+					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
+				);
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		83CBBA211A601CBA00E9B192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"\"$(SDKROOT)/usr/lib/swift\"",
+					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
+					"\"$(inherited)\"",
+				);
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"-DFOLLY_NO_CONFIG",
+					"-DFOLLY_MOBILE=1",
+					"-DFOLLY_USE_LIBCPP=1",
+					"-DFOLLY_CFG_NO_COROUTINES=1",
+					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
+				);
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00E357021AD99517003FC87E /* Build configuration list for PBXNativeTarget "ManifestQuranTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00E356F61AD99517003FC87E /* Debug */,
+				00E356F71AD99517003FC87E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "ManifestQuran" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13B07F941A680F5B00A75B9A /* Debug */,
+				13B07F951A680F5B00A75B9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "ManifestQuran" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83CBBA201A601CBA00E9B192 /* Debug */,
+				83CBBA211A601CBA00E9B192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 83CBB9F71A601CBA00E9B192 /* Project object */;
+}

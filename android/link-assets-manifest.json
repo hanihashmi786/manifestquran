@@ -1,0 +1,121 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "screens/assets/fonts/ahronbd.ttf",
+      "sha1": "c093ee2776468a93549b6d6368fe22fa15cea2c6"
+    },
+    {
+      "path": "screens/assets/fonts/AKHBR.TTF",
+      "sha1": "faf72007a9890e909f5f1c2f1b8ad2c09aed3794"
+    },
+    {
+      "path": "screens/assets/fonts/AKHBRBD.TTF",
+      "sha1": "1f27a74848dd963a7a6a90a88e6e3b303d6a634f"
+    },
+    {
+      "path": "screens/assets/fonts/AlAfefah.ttf",
+      "sha1": "f0d38c642bc38ab71b2bc781bdc605d405c6c49a"
+    },
+    {
+      "path": "screens/assets/fonts/AlEkbariahfont.ttf",
+      "sha1": "dab985ef6bb66a0d9773731bc600ff0c703b6b7f"
+    },
+    {
+      "path": "screens/assets/fonts/ALGER.TTF",
+      "sha1": "715e0272e0dfc7240935dc07715404444ccbbe86"
+    },
+    {
+      "path": "screens/assets/fonts/andlso.ttf",
+      "sha1": "82e124ae8b33779228d776e6ecac02b11d736890"
+    },
+    {
+      "path": "screens/assets/fonts/angsa.ttf",
+      "sha1": "eed72c1d34e1b9890265645849b433a1afae572e"
+    },
+    {
+      "path": "screens/assets/fonts/angsab.ttf",
+      "sha1": "fa81af179fb7f66546b068e536f3edce85da545f"
+    },
+    {
+      "path": "screens/assets/fonts/angsai.ttf",
+      "sha1": "7adf6683e64fe8fdb6b97aceade90b70a6f7f466"
+    },
+    {
+      "path": "screens/assets/fonts/angsau.ttf",
+      "sha1": "56785c7acd153ff5de9831449ab091730d265e3a"
+    },
+    {
+      "path": "screens/assets/fonts/angsaub.ttf",
+      "sha1": "21c1257a5cd7aea45a04e689dd83551cb1277bd4"
+    },
+    {
+      "path": "screens/assets/fonts/angsaui.ttf",
+      "sha1": "86b25f36c2244100775961980f1a1eed49a29847"
+    },
+    {
+      "path": "screens/assets/fonts/angsauz.ttf",
+      "sha1": "b61758ee49158530d6379f9854801c8847e4a173"
+    },
+    {
+      "path": "screens/assets/fonts/angsaz.ttf",
+      "sha1": "16282eacfbc5fba86da5ff091baeb4095b7170f8"
+    },
+    {
+      "path": "screens/assets/fonts/ANTQUAB.TTF",
+      "sha1": "e6a1ab664b961c973a4a241b2a4eca70e324b6d6"
+    },
+    {
+      "path": "screens/assets/fonts/ANTQUABI.TTF",
+      "sha1": "05072f8e8819f3b9313215f65100c30c880982dd"
+    },
+    {
+      "path": "screens/assets/fonts/ANTQUAI.TTF",
+      "sha1": "acc115c0f9f6a25bee5ff37f8af4fdd695d8b596"
+    },
+    {
+      "path": "screens/assets/fonts/aparaj.ttf",
+      "sha1": "43d4f440203d39943db12d293fd91c74f491bb99"
+    },
+    {
+      "path": "screens/assets/fonts/aparajb.ttf",
+      "sha1": "b2404f6cd64f9ed54d79a9bb20675fa27de434a5"
+    },
+    {
+      "path": "screens/assets/fonts/aparajbi.ttf",
+      "sha1": "e576443cc729fa4093c13d10abbc70b641f8d6e5"
+    },
+    {
+      "path": "screens/assets/fonts/aparaji.ttf",
+      "sha1": "118845586fb41554b28d0ed705923c02b995607c"
+    },
+    {
+      "path": "screens/assets/fonts/arabic7modernssk_0.ttf",
+      "sha1": "974773312b77f859016c03a14659ea037f60a3b0"
+    },
+    {
+      "path": "screens/assets/fonts/arabic_transparent_0.ttf",
+      "sha1": "ad39b48e6b60de6332aaa43793d34eade7dd39ef"
+    },
+    {
+      "path": "screens/assets/fonts/arabic_transparent_bold_0.ttf",
+      "sha1": "3e9ec3c8f220c05d725b73a8d88f8e8d235ac57f"
+    },
+    {
+      "path": "screens/assets/fonts/Hanuman-Black.ttf",
+      "sha1": "711312351ac37b7d20d6605b922a1263852e368a"
+    },
+    {
+      "path": "screens/assets/fonts/Hanuman-Bold.ttf",
+      "sha1": "26c804ded403e4ef89a5baba89077bb59075ebde"
+    },
+    {
+      "path": "screens/assets/fonts/Hanuman-Light.ttf",
+      "sha1": "bea7d4a1c0a78c31bb71b01039af19d3529dae38"
+    },
+    {
+      "path": "screens/assets/fonts/Hanuman-Regular.ttf",
+      "sha1": "714a490afe6590ebfa6eec72c1874b68b4619ae7"
+    }
+  ]
+}
